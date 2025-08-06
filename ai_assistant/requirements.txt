@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+rich
+faiss-cpu
+sqlite-utils
+httpx
+python-dotenv
+# LLM and image generation API clients to be added as needed
